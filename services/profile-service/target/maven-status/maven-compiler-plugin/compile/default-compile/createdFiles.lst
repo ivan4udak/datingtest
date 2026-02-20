@@ -1,0 +1,6 @@
+com\datingamazing\profile\api\CreateUserResponse.class
+com\datingamazing\profile\api\CreateUserRequest.class
+com\datingamazing\profile\db\UserDao.class
+com\datingamazing\profile\service\UserService.class
+com\datingamazing\profile\api\UserController.class
+com\datingamazing\profile\ProfileServiceApplication.class
