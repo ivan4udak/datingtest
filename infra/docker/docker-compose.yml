@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: dating-postgres
+    environment:
+      POSTGRES_DB: dat
+      POSTGRES_USER: wonder
+      POSTGRES_PASSWORD: amazing
+    ports:
+      - "5432:5432"
+    volumes:
+      - dating_pgdata:/var/lib/postgresql/data
+
+volumes:
+  dating_pgdata:
