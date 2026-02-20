@@ -1,0 +1,34 @@
+# ===== Java / Maven =====
+target/
+*.class
+*.log
+
+# Maven wrapper cache is ok to keep locally, но в репо не надо
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties.lock
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+out/
+
+# (Если хочешь сохранить .idea/.gitignore — можно, он не мешает)
+
+# ===== VS Code =====
+.vscode/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Env / secrets =====
+.env
+*.env
+**/application-local.yml
+**/application-local.yaml
+
+# ===== Docker =====
+**/.docker/
+docker-data/
+
+infra/
